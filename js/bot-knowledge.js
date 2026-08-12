@@ -1,48 +1,49 @@
 /* ============================================================
-   bot-knowledge.js  –  Gerardo el Grande Knowledge Base
+   bot-knowledge.js  –  Gerardo Olmedo Knowledge Base
    ============================================================ */
 
 const botKnowledge = {
 
   /* ── Profile ── */
   profile: {
-    name: 'Gerardo el Grande',
-    totalYearsExperience: 15,
-    devopsYears: 6,
+    name: 'Gerardo Olmedo',
+    totalYearsExperience: 17,
+    devopsYears: 7,
     currentRole: {
-      en: 'Cloud Engineer at TCS',
-      es: 'Ingeniero Cloud en TCS',
+      en: 'Cloud Support Engineer at TCS',
+      es: 'Ingeniero de Soporte Cloud en TCS',
     },
     currentRoleSince: 'Jan 2022',
     industries: {
-      en: 'Energy, Electric Power Generation, Utilities, Technology, Cloud Consulting, Data Services',
-      es: 'Energía, Generación Eléctrica, Utilities, Tecnología, Consultoría Cloud, Servicios de Datos',
+      en: 'IT Services, Cloud Consulting, Technology, Software Development',
+      es: 'Servicios IT, Consultoría Cloud, Tecnología, Desarrollo de Software',
     },
     languages: {
       en: ['Spanish (Native)', 'English (Professional)'],
       es: ['Español (Nativo)', 'Inglés (Profesional)'],
     },
     location: {
-      en: 'Gerardo is based in Mexico and is open to remote opportunities globally.',
-      es: 'Gerardo está basado en México y está abierto a oportunidades remotas globalmente.',
+      en: 'Gerardo is based in Barcelona, Spain, and is open to remote opportunities globally.',
+      es: 'Gerardo está basado en Barcelona, España, y está abierto a oportunidades remotas globalmente.',
     },
     email: 'g.olmedof@gmail.com',
+    whatsapp: '+34 603 40 19 57',
     linkedin: 'https://www.linkedin.com/in/gerardo-olmedo',
   },
 
   /* ── Experience ── */
   experience: {
     summary: {
-      en: 'Gerardo el Grande has 15+ years of experience in IT and business. He has 6+ years of hands-on cloud and AWS expertise, working as a Cloud Engineer at TCS since January 2022. His background covers enterprise data platforms, cloud architecture, DevOps, infrastructure as code, CI/CD, and Agile project management. Prior to tech he worked in HR, administration, and finance.',
-      es: 'Gerardo el Grande tiene más de 15 años de experiencia en IT y negocios. Cuenta con más de 6 años de experiencia práctica en cloud y AWS, trabajando como Ingeniero Cloud en TCS desde enero 2022. Su trayectoria abarca plataformas de datos empresariales, arquitectura cloud, DevOps, infraestructura como código, CI/CD y gestión de proyectos Agile.',
+      en: 'Gerardo Olmedo has 17+ years of experience in IT and business. He has 7+ years of hands-on cloud and AWS expertise, working as a Cloud Support Engineer at TCS since January 2022. His background covers AWS CloudOps, cloud architecture, DevOps, infrastructure as code, CI/CD, and Agile project management. Prior to tech he worked in HR, administration, and finance.',
+      es: 'Gerardo Olmedo tiene más de 17 años de experiencia en IT y negocios. Cuenta con más de 7 años de experiencia práctica en cloud y AWS, trabajando como Ingeniero de Soporte Cloud en TCS desde enero 2022. Su trayectoria abarca AWS CloudOps, arquitectura cloud, DevOps, infraestructura como código, CI/CD y gestión de proyectos Agile.',
     },
 
     byTechnology: {
       'aws': {
-        years: 6, level: 'Expert',
+        years: 7, level: 'Expert',
         details: {
-          en: 'Gerardo has 6+ years of hands-on AWS experience. He works daily with EC2, S3, Lambda, CloudWatch, CloudFormation, DynamoDB, DMS, and EMR. Currently supporting enterprise data platform operations for a major US electric power company at TCS.',
-          es: 'Gerardo tiene más de 6 años de experiencia práctica en AWS. Trabaja diariamente con EC2, S3, Lambda, CloudWatch, CloudFormation, DynamoDB, DMS y EMR. Actualmente da soporte a operaciones de plataforma de datos empresarial para una importante empresa eléctrica de EE.UU. en TCS.',
+          en: 'Gerardo has 7+ years of hands-on AWS experience. He works daily with CloudFormation, EC2, DMS, Security Groups, CloudWatch, DynamoDB, Lambda, Redshift, and Glue as a Cloud Support Engineer at TCS, deploying via GitHub CI/CD.',
+          es: 'Gerardo tiene más de 7 años de experiencia práctica en AWS. Trabaja diariamente con CloudFormation, EC2, DMS, Security Groups, CloudWatch, DynamoDB, Lambda, Redshift y Glue como Ingeniero de Soporte Cloud en TCS, desplegando vía CI/CD con GitHub.',
         },
       },
       'cloudformation': {
@@ -132,8 +133,29 @@ const botKnowledge = {
       'cicd': {
         years: 5, level: 'Advanced',
         details: {
-          en: 'Gerardo has 5+ years of CI/CD experience designing and implementing pipelines with Jenkins, Nexus, and AWS services for automated testing, building, and deployment workflows.',
-          es: 'Gerardo tiene más de 5 años de experiencia en CI/CD diseñando e implementando pipelines con Jenkins, Nexus y servicios AWS para flujos automatizados de testing, build y despliegue.',
+          en: 'Gerardo has 5+ years of CI/CD experience designing and implementing pipelines with GitHub, Jenkins, Nexus, and AWS services for automated testing, building, and deployment workflows.',
+          es: 'Gerardo tiene más de 5 años de experiencia en CI/CD diseñando e implementando pipelines con GitHub, Jenkins, Nexus y servicios AWS para flujos automatizados de testing, build y despliegue.',
+        },
+      },
+      'github': {
+        years: 4, level: 'Advanced',
+        details: {
+          en: 'Gerardo has 4+ years of GitHub experience, using it to deploy and manage CI/CD pipelines in his current Cloud Support Engineer role at TCS.',
+          es: 'Gerardo tiene más de 4 años de experiencia con GitHub, usándolo para desplegar y gestionar pipelines CI/CD en su rol actual de Ingeniero de Soporte Cloud en TCS.',
+        },
+      },
+      'redshift': {
+        years: 3, level: 'Advanced',
+        details: {
+          en: 'Gerardo has hands-on experience with AWS Redshift for enterprise data warehousing as part of his current Cloud Support Engineer role at TCS.',
+          es: 'Gerardo tiene experiencia práctica con AWS Redshift para data warehousing empresarial en su rol actual de Ingeniero de Soporte Cloud en TCS.',
+        },
+      },
+      'glue': {
+        years: 3, level: 'Advanced',
+        details: {
+          en: 'Gerardo has hands-on experience with AWS Glue for data integration and ETL workflows as part of his current Cloud Support Engineer role at TCS.',
+          es: 'Gerardo tiene experiencia práctica con AWS Glue para integración de datos y flujos ETL en su rol actual de Ingeniero de Soporte Cloud en TCS.',
         },
       },
       'docker': {
@@ -188,15 +210,15 @@ const botKnowledge = {
       'scrum': {
         years: 6, level: 'Expert',
         details: {
-          en: 'Gerardo has 6+ years of Scrum experience including PSM I certification. He has managed geographically distributed software teams, facilitated Scrum ceremonies, and implemented SAFe at scale.',
-          es: 'Gerardo tiene más de 6 años de experiencia en Scrum, incluyendo certificación PSM I. Ha gestionado equipos de software distribuidos geográficamente, facilitado ceremonias Scrum e implementado SAFe a escala.',
+          en: 'Gerardo has 6+ years of Scrum experience including his Professional Scrum Master I (PSM I) certification. He has managed geographically distributed software teams, facilitated Scrum ceremonies (Scrum of Scrums, PI Planning), and handled P&L planning and stakeholder management.',
+          es: 'Gerardo tiene más de 6 años de experiencia en Scrum, incluyendo su certificación Professional Scrum Master I (PSM I). Ha gestionado equipos de software distribuidos geográficamente, facilitado ceremonias Scrum (Scrum of Scrums, PI Planning) y gestionado planificación P&L y stakeholders.',
         },
       },
       'agile': {
         years: 6, level: 'Expert',
         details: {
-          en: 'Gerardo has 6+ years of Agile experience as Scrum Master and team lead, using Scrum, SAFe, Kanban, and Agile project management tools including Jira and Confluence.',
-          es: 'Gerardo tiene más de 6 años de experiencia Agile como Scrum Master y líder de equipo, usando Scrum, SAFe, Kanban y herramientas de gestión de proyectos Agile como Jira y Confluence.',
+          en: 'Gerardo has 6+ years of Agile experience as Scrum Master and Agile mindset practitioner, using Scrum, Kanban, and Agile project management tools including Jira and Confluence.',
+          es: 'Gerardo tiene más de 6 años de experiencia Agile como Scrum Master y con mentalidad Agile, usando Scrum, Kanban y herramientas de gestión de proyectos Agile como Jira y Confluence.',
         },
       },
       'gcp': {
@@ -238,9 +260,9 @@ const botKnowledge = {
 
     jobs: [
       {
-        title: { en: 'Cloud Engineer', es: 'Ingeniero Cloud' },
+        title: { en: 'Cloud Support Engineer', es: 'Ingeniero de Soporte Cloud' },
         company: 'TCS',
-        industries: { en: 'Energy, Electric Power Generation, Utilities', es: 'Energía, Generación Eléctrica, Utilities' },
+        industries: { en: 'IT Services, Cloud Consulting', es: 'Servicios IT, Consultoría Cloud' },
         period: 'Jan 2022 – Present',
       },
       {
@@ -265,39 +287,37 @@ const botKnowledge = {
         title: { en: 'Head of Human Resources', es: 'Jefe de Recursos Humanos' },
         company: 'Instituto de Salud del Estado de México',
         industries: { en: 'Healthcare, Public Administration', es: 'Salud, Administración Pública' },
-        period: '2015 – 2018',
+        period: 'Jan 2015 – Jan 2018',
       },
       {
         title: { en: 'Administrative Manager', es: 'Gerente Administrativo' },
         company: 'Instituto de Salud del Estado de México',
         industries: { en: 'Healthcare, Public Administration', es: 'Salud, Administración Pública' },
-        period: '2011 – 2015',
+        period: 'Jan 2011 – Jan 2015',
       },
       {
         title: { en: 'General Accountant', es: 'Contador General' },
         company: 'Grupo México',
         industries: { en: 'Mining, Natural Resources, Corporate Finance', es: 'Minería, Recursos Naturales, Finanzas Corporativas' },
-        period: '2009 – 2011',
+        period: 'Jan 2009 – Jan 2011',
       },
     ],
   },
 
   /* ── Certifications ── */
   certifications: {
-    total: 4,
-    official: 1,
-    expired: 3,
+    total: 5,
     list: {
-      en: 'Gerardo holds 4 certifications: AWS Solutions Architect Associate (expired Sep 2024), AWS Developer Associate (expired Jul 2025), AWS Cloud Practitioner (expired Sep 2024), and Professional Scrum Master I / PSM I (active, Nov 2020).',
-      es: 'Gerardo tiene 4 certificaciones: AWS Solutions Architect Associate (expirada Sep 2024), AWS Developer Associate (expirada Jul 2025), AWS Cloud Practitioner (expirada Sep 2024), y Professional Scrum Master I / PSM I (activa, Nov 2020).',
+      en: 'Gerardo holds 5 certifications: AWS Certified CloudOps Engineer – Associate (2026–2029), AWS Certified Solutions Architect – Associate (2021–2024), AWS Certified Developer – Associate (2022–2025), AWS Certified Cloud Practitioner (2021–2024), and Professional Scrum Master I / PSM I (2021).',
+      es: 'Gerardo tiene 5 certificaciones: AWS Certified CloudOps Engineer – Associate (2026–2029), AWS Certified Solutions Architect – Associate (2021–2024), AWS Certified Developer – Associate (2022–2025), AWS Certified Cloud Practitioner (2021–2024), y Professional Scrum Master I / PSM I (2021).',
     },
   },
 
   /* ── Education ── */
   education: {
     list: {
-      en: 'MBA from IPN (2009–2011), Bachelor\'s in Accounting & Business Management from IPN (2004–2008), Diploma in Senior Management & Hospital Quality from UNAM (2011), and English Language Program at Kaplan International College London (2022–2023).',
-      es: 'MBA en IPN (2009–2011), Licenciatura en Contaduría y Administración en IPN (2004–2008), Diplomado en Alta Dirección y Calidad Hospitalaria en UNAM (2011), y Programa de Inglés en Kaplan International College London (2022–2023).',
+      en: 'MBA from IPN (2009–2011), Bachelor\'s in Accounting from IPN (2004–2008), Diploma in Senior Management & Quality in Hospital Systems from UNAM (Jan–Jul 2011), and English Language Program at Kaplan International College London (Oct 2022–Feb 2023).',
+      es: 'MBA en IPN (2009–2011), Licenciatura en Contaduría y Administración en IPN (2004–2008), Diplomado en Alta Dirección y Calidad en Sistemas Hospitalarios en UNAM (Ene–Jul 2011), y Programa de Inglés en Kaplan International College London (Oct 2022–Feb 2023).',
     },
   },
 
@@ -308,20 +328,20 @@ const botKnowledge = {
       es: '¡Hola! Soy el asistente del portfolio de Gerardo. Puedo responder preguntas sobre su experiencia como ingeniero cloud, expertise en AWS, certificaciones, habilidades y trayectoria. ¿Qué te gustaría saber?',
     },
     contact: {
-      en: 'You can reach Gerardo at g.olmedof@gmail.com or connect on LinkedIn at linkedin.com/in/gerardo-olmedo.',
-      es: 'Puedes contactar a Gerardo en g.olmedof@gmail.com o conectar en LinkedIn en linkedin.com/in/gerardo-olmedo.',
+      en: 'You can reach Gerardo at g.olmedof@gmail.com, on WhatsApp at +34 603 40 19 57, or connect on LinkedIn at linkedin.com/in/gerardo-olmedo.',
+      es: 'Puedes contactar a Gerardo en g.olmedof@gmail.com, por WhatsApp al +34 603 40 19 57, o conectar en LinkedIn en linkedin.com/in/gerardo-olmedo.',
     },
     salary: {
       en: "Gerardo's compensation expectations are not disclosed here. Please reach out directly to discuss.",
       es: 'Las expectativas salariales de Gerardo no se divulgan aquí. Por favor contacta directamente para discutirlo.',
     },
     availability: {
-      en: 'Gerardo is currently employed as Cloud Engineer at TCS and is open to new remote opportunities globally. Feel free to reach out.',
-      es: 'Gerardo actualmente trabaja como Ingeniero Cloud en TCS y está abierto a nuevas oportunidades remotas globalmente. No dudes en contactarle.',
+      en: 'Gerardo is currently employed as Cloud Support Engineer at TCS and is open to new remote opportunities globally. Feel free to reach out.',
+      es: 'Gerardo actualmente trabaja como Ingeniero de Soporte Cloud en TCS y está abierto a nuevas oportunidades remotas globalmente. No dudes en contactarle.',
     },
     visa: {
-      en: 'Gerardo is based in Mexico and is open to remote opportunities globally. He is not currently seeking relocation.',
-      es: 'Gerardo está basado en México y está abierto a oportunidades remotas globalmente. Actualmente no busca reubicación.',
+      en: 'Gerardo is based in Barcelona, Spain, and is open to remote opportunities globally. He is not currently seeking relocation.',
+      es: 'Gerardo está basado en Barcelona, España, y está abierto a oportunidades remotas globalmente. Actualmente no busca reubicación.',
     },
     notFound: {
       en: "I can only answer questions about Gerardo's professional profile. Ask about experience, certifications, skills, or education.",
