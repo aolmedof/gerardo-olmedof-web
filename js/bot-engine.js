@@ -83,7 +83,7 @@ const BotEngine = (() => {
     if (/^(hi\b|hello|hey\b|help me|hola|ayuda|buenos|buenas|gracias|thanks)/i.test(t.trim()))
       return 'greeting';
 
-    if (/visa|work permit|work authorization|sponsor|permiso de trabajo|patrocinio|authorized to work|where is he|where is gerardo|based in|location|ubicación|dónde está|dónde vive|mexico|méxico|remoto/i.test(t))
+    if (/visa|work permit|work authorization|sponsor|permiso de trabajo|patrocinio|authorized to work|where is he|where is gerardo|based in|location|ubicación|dónde está|dónde vive|mexico|méxico|spain|españa|barcelona|remoto/i.test(t))
       return 'visa';
 
     if (/salary|rate\b|compensation|how much does he (earn|make|charge|cost)|sueldo|salario|tarifa|cobra|cuánto cobra/i.test(t))
@@ -131,7 +131,7 @@ const BotEngine = (() => {
     const L = lang || 'en';
 
     // 1. Location/visa — always wins if keyword detected
-    if (/visa|work permit|sponsor|permiso de trabajo|where is|based in|location|ubicación|dónde está|mexico|méxico/i.test(query))
+    if (/visa|work permit|sponsor|permiso de trabajo|where is|based in|location|ubicación|dónde está|mexico|méxico|spain|españa|barcelona/i.test(query))
       return k.meta.visa[L] || k.meta.visa.en;
 
     const intent = detectIntent(query);

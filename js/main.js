@@ -1,5 +1,5 @@
 /* ============================================================
-   main.js  –  Gerardo el Grande Personal Portfolio
+   main.js  –  Gerardo Olmedo Personal Portfolio
    ============================================================ */
 
 /* ── State ── */
@@ -12,6 +12,14 @@ const certGroups = [
     color: '#FF9900',
     icon: 'fa-brands fa-aws',
     certs: [
+      {
+        name: 'AWS Certified CloudOps Engineer – Associate',
+        badge: null,
+        type: 'official',
+        certId: '8312a2a9e31647f8867770d3e9e1b5fb',
+        url: 'https://www.credly.com/users/gerardo-olmedo',
+        period: '2026 – 2029',
+      },
       {
         name: 'AWS Certified Solutions Architect – Associate',
         badge: 'img/badges/aws-solutions-architect-associate.png',
@@ -49,7 +57,7 @@ const certGroups = [
         type: 'official',
         certId: '597284',
         url: 'https://www.scrum.org/certificates/597284',
-        period: 'Nov 2020',
+        period: '2021',
       },
     ],
   },
@@ -57,12 +65,14 @@ const certGroups = [
 
 /* ── Skills dots ratings ── */
 const skillDotRatings = [
+  { name: 'CloudOps',       dots: 5 },
   { name: 'AWS',            dots: 5 },
   { name: 'Cloud Computing',dots: 5 },
   { name: 'Scrum',          dots: 5 },
   { name: 'Agile',          dots: 5 },
   { name: 'S3',             dots: 5 },
   { name: 'Terraform',      dots: 4 },
+  { name: 'GitHub',         dots: 4 },
   { name: 'CloudFormation', dots: 4 },
   { name: 'Linux',          dots: 4 },
   { name: 'Jenkins',        dots: 4 },
@@ -76,6 +86,8 @@ const skillDotRatings = [
   { name: 'SQL',            dots: 4 },
   { name: 'Networking',     dots: 4 },
   { name: 'Jira/Confluence',dots: 4 },
+  { name: 'Redshift',       dots: 3 },
+  { name: 'Glue',           dots: 3 },
   { name: 'Docker',         dots: 3 },
   { name: 'ServiceNow',     dots: 3 },
   { name: 'Python',         dots: 3 },
@@ -262,10 +274,14 @@ function renderCertifications(t) {
         ? `<p class="cert-id">${cert.certId}</p>`
         : '';
 
+      const badgeHtml = cert.badge
+        ? `<img src="${cert.badge}" alt="${cert.name}" class="cert-badge-img" loading="lazy" />`
+        : `<div class="cert-badge-icon" style="color:${group.color}; background:${group.color}18;"><i class="${group.icon}"></i></div>`;
+
       return `
         <div class="cert-card" data-aos="zoom-in" data-aos-delay="${(ci % 4) * 80}">
           <div class="cert-card-top">
-            <img src="${cert.badge}" alt="${cert.name}" class="cert-badge-img" loading="lazy" />
+            ${badgeHtml}
             <div class="cert-info">
               <h4 class="cert-name">${cert.name}</h4>
               ${periodHtml}
@@ -371,6 +387,7 @@ function renderContact(t) {
   document.querySelector('[data-i18n="contact.title"]').textContent       = t.contact.title;
   document.querySelector('[data-i18n="contact.subtitle"]').textContent    = t.contact.subtitle;
   document.querySelector('[data-i18n="contact.email_label"]').textContent = t.contact.email_label;
+  document.querySelector('[data-i18n="contact.whatsapp_label"]').textContent = t.contact.whatsapp_label;
   document.querySelector('[data-i18n="contact.form_name"]').placeholder   = t.contact.form_name;
   document.querySelector('[data-i18n="contact.form_email"]').placeholder  = t.contact.form_email;
   document.querySelector('[data-i18n="contact.form_message"]').placeholder = t.contact.form_message;
@@ -380,6 +397,19 @@ function renderContact(t) {
 function renderFooter(t) {
   document.querySelector('[data-i18n="footer.copyright"]').textContent = t.footer.copyright;
   document.querySelector('[data-i18n="footer.built"]').textContent     = t.footer.built;
+}
+
+/* ── WhatsApp links — bilingual prefilled message ── */
+const whatsappNumber = '34603401957';
+const whatsappMessages = {
+  en: "Hi Gerardo, I saw your portfolio and I'd like to get in touch.",
+  es: 'Hola Gerardo, vi tu portafolio y me gustaría contactarte.',
+};
+
+function updateWhatsAppLinks(lang) {
+  const msg = whatsappMessages[lang] || whatsappMessages.en;
+  const href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`;
+  document.querySelectorAll('.whatsapp-link').forEach(el => { el.href = href; });
 }
 
 function applyTranslations(lang) {
@@ -394,6 +424,7 @@ function applyTranslations(lang) {
   renderContact(t);
   renderFooter(t);
   updateAIPromptBar(lang);
+  updateWhatsAppLinks(lang);
 }
 
 /* ── AI Prompt Bar — Bot Integration ── */
