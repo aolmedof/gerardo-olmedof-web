@@ -14,11 +14,11 @@ const certGroups = [
     certs: [
       {
         name: 'AWS Certified CloudOps Engineer – Associate',
-        badge: null,
+        badge: 'img/badges/aws-cloudops-engineer-associate.png',
         type: 'official',
         certId: '8312a2a9e31647f8867770d3e9e1b5fb',
         url: 'https://www.credly.com/users/gerardo-olmedo',
-        period: '2026 – 2029',
+        period: 'Jun 2026 – Jun 2029',
       },
       {
         name: 'AWS Certified Solutions Architect – Associate',
@@ -53,7 +53,7 @@ const certGroups = [
     certs: [
       {
         name: 'Professional Scrum Master I (PSM I)',
-        badge: 'img/badges/psm-i.svg',
+        badge: 'img/badges/psm-i.png',
         type: 'official',
         certId: '597284',
         url: 'https://www.scrum.org/certificates/597284',
